@@ -1,0 +1,12 @@
+crew-cc
+Copyright 2026 Michele Balsamo
+
+This product includes material adapted from openai/codex-plugin-cc
+(https://github.com/openai/codex-plugin-cc), Copyright 2026 OpenAI,
+licensed under the Apache License, Version 2.0:
+  - plugins/crew/prompts/adversarial-review.md (adapted from prompts/adversarial-review.md)
+  - plugins/crew/schemas/review-output.schema.json (extended from schemas/review-output.schema.json)
+
+Delegation runs through the cursor-delegate skill from amElnagdy/delegate-skills
+(https://github.com/amElnagdy/delegate-skills, MIT). It is not bundled here; it is
+installed separately at ~/.claude/skills/cursor-delegate.

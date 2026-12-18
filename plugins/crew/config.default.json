@@ -1,0 +1,21 @@
+{
+  "planReviewModel": "codex:gpt-6.3-astra@medium",
+  "backgroundReviewModel": "codex:gpt-6.3-astra@high",
+  "reviewModel": "codex:gpt-6.3-astra@xhigh",
+  "criticalReviewModel": "codex:gpt-6.3-astra@max",
+  "deepModel": "codex:gpt-6.3-astra@max",
+  "deepAlternateModel": "codex:gpt-6.2-sol@max",
+  "delegateModel": "grok-4.7-high",
+  "codexPath": "codex",
+  "relayPath": "~/.claude/skills/cursor-delegate/scripts/relay.mjs",
+  "openrouterBaseUrl": "https://openrouter.ai/api/v1",
+  "openrouterKeyFile": "~/.config/openrouter/key.env",
+  "nvidiaKeyFile": "~/.config/nvidia/key.env",
+  "reviewTimeout": "45m",
+  "apiTimeout": "5m",
+  "delegateTimeout": "45m",
+  "maxContextKB": 200,
+  "maxUntrackedFileKB": 100,
+  "outputLanguage": "Italian",
+  "codexReviewer": false
+}
